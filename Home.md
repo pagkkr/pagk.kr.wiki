@@ -1,6 +1,8 @@
 # 휴고 테마
 
+- 휴고 아카데믹 https://themes.gohugo.io/academic/
 - 아카데믹 집 파일 https://github.com/sourcethemes/academic-kickstart/archive/master.zip
+- 아카데믹 킥스타트 https://github.com/sourcethemes/academic-kickstart/
 
 
 # 빈번하게 수정되는 것
