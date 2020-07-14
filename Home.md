@@ -1,3 +1,8 @@
+# 서브도메인
+
+- https://groups.pagk.kr
+- https://kpml.pagk.kr
+
 # 휴고 테마
 
 - 휴고 아카데믹 https://themes.gohugo.io/academic/
